@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Codev | Desarrollo Web Independiente</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+  <div class="phone-frame" id="canvas">
+    <!-- Barra de progreso superior estilo Stories/TikTok -->
+    <div class="progress-container">
+      <div class="progress-bar" id="bar-0"></div>
+      <div class="progress-bar" id="bar-1"></div>
+      <div class="progress-bar" id="bar-2"></div>
+      <div class="progress-bar" id="bar-3"></div>
+    </div>
+
+    <!-- Escena 1: Gancho (0s - 4s) -->
+    <section class="scene active" data-duration="4000">
+      <span class="badge">💻 CODEV • DESARROLLO WEB</span>
+      <h1>¿Tu negocio aún no tiene una <span class="highlight">página web</span>?</h1>
+      <p class="subtitle">Convierte visitas en clientes con un diseño moderno y rápido.</p>
+      <div class="glow-circle"></div>
+    </section>
+
+    <!-- Escena 2: Código real (4s - 10s) -->
+    <section class="scene" data-duration="6000">
+      <span class="badge">⚡ CÓDIGO A MEDIDA</span>
+      <h2>Desarrollado desde cero para destacar</h2>
+      <div class="code-window">
+        <div class="window-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="file-name">proyecto-cliente.js</span>
+        </div>
+        <pre><code id="typing-code"></code></pre>
+      </div>
+    </section>
+
+    <!-- Escena 3: Beneficios / Responsive (10s - 15s) -->
+    <section class="scene" data-duration="5000">
+      <span class="badge">📱 100% RESPONSIVE</span>
+      <h2>Perfecta en celular y computadora</h2>
+      <ul class="features">
+        <li>🚀 Carga ultra rápida</li>
+        <li>🎨 Diseño moderno y profesional</li>
+        <li>📲 Botón directo a tu WhatsApp</li>
+        <li>🔍 Optimizada para Google</li>
+      </ul>
+    </section>
+
+    <!-- Escena 4: Llamado a la acción / Contacto (15s - 20s) -->
+    <section class="scene" data-duration="5000">
+      <span class="badge">🤝 TRABAJEMOS JUNTOS</span>
+      <h2>Cotiza tu web hoy mismo</h2>
+      <div class="contact-card">
+        <p class="brand">Armando Pichen • <strong>Codev</strong></p>
+        <a href="https://wa.me" target="_blank" class="wsp-btn">
+          📲 WhatsApp: 994 598 487
+        </a>
+        <p class="github">💻 github.com/armando-pichen-namoc-codev</p>
+      </div>
+      <button id="replay-btn" class="replay-btn">↻ Repetir video</button>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
